@@ -6,7 +6,7 @@
 
 window.STALL_STATUS = {
 
-  available: [5, 7],
+  available: [5],
 
   unavailable: [],
 
